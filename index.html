@@ -1,143 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estudi 3D | Arquitectura & Modelatge</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18221f">
+  <meta name="description" content="Portfoli d'arquitectura de Marc Vidal. Disseny arquitectònic, modelatge 3D i visualització d'espais.">
+  <title>Marc Vidal — Arquitectura &amp; Modelatge 3D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <header class="site-header" id="inici">
+    <a class="brand" href="#inici" aria-label="Marc Vidal, inici">
+      <span class="brand-mark">MV<span>.</span></span>
+      <span class="brand-name">MARC VIDAL<small>ARQUITECTURA</small></span>
+    </a>
 
-    <header>
-        <nav>
-            <div class="logo">ARQ // 3D</div>
-            <ul>
-                <li><a href="#sobre-mi">Qui soc</a></li>
-                <li><a href="#models-3d">Models 3D</a></li>
-                <li><a href="#portfoli">Portfoli</a></li>
-                <li><a href="#contacte">Contacte</a></li>
-            </ul>
-        </nav>
-    </header>
+    <button class="menu-toggle" type="button" aria-label="Obrir el menú" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Exploració espacial a través del modelatge tridimensional.</h1>
-            <p>Projecte d'arquitectura contemporània centrat en la precisió geomètrica i la llum natural.</p>
-            <a href="#models-3d" class="btn">Explora els Models</a>
+    <nav class="main-nav" id="main-nav" aria-label="Navegació principal">
+      <a href="#sobre-mi">Sobre mi</a>
+      <a href="#projectes">Projectes</a>
+      <a href="#contacte" class="nav-contact">Parlem <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ESTUDI INDEPENDENT · LLEIDA</p>
+        <h1 id="hero-title">Espais amb<br><em>intenció.</em></h1>
+        <p class="hero-intro">Soc en Marc Vidal, arquitecte i modelador 3D. Transformo idees en espais, combinant sensibilitat arquitectònica, precisió tècnica i representació digital.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projectes">Explora els projectes <span>↘</span></a>
+          <a class="text-link" href="#sobre-mi">Coneix-me <span>↗</span></a>
         </div>
+        <div class="hero-footnote"><span class="status-dot"></span> DISPONIBLE PER A NOUS PROJECTES <span class="mono">2026—27</span></div>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="hero-art-label"><span>01 / 02</span><span>ESTUDI DE VOLUMS</span></div>
+        <img class="hero-art" src="assets/hero-architecture.svg" alt="Il·lustració arquitectònica d'un habitatge contemporani amb volums geomètrics">
+        <div class="hero-art-caption">Llum, proporció i materialitat.</div>
+      </div>
+      <div class="hero-index" aria-hidden="true">MV—26</div>
     </section>
 
-    <section id="sobre-mi" class="container">
-        <h2>Qui soc</h2>
-        <div class="about-grid">
-            <div class="about-text">
-                <p>Hola, soc en <strong>Marc Soler</strong>, estudiant d'últim curs d'Arquitectura Tècnica i Edificació. La meva passió se centra en la intersecció entre el disseny arquitectònic sostenible i les noves tecnologies de visualització digital.</p>
-                <p>Aquest espai web recull el meu projecte actual: el desenvolupament integral de dues estructures arquitectòniques concebudes des de zero mitjançant fluxos de treball BIM i renderitzat d'alta precisió.</p>
-            </div>
-            <div class="about-stats">
-                <div class="stat-box">
-                    <span class="number">2</span>
-                    <span class="label">Models 3D Principals</span>
-                </div>
-                <div class="stat-box">
-                    <span class="number">BIM</span>
-                    <span class="label">Metodologia de Treball</span>
-                </div>
-            </div>
-        </div>
+    <section class="intro-band" aria-label="Filosofia de treball">
+      <p>DE LA PRIMERA IDEA AL MODEL DIGITAL.</p>
+      <span>—</span>
+      <p>ARQUITECTURA QUE ES POT EXPLORAR.</p>
+      <span>—</span>
+      <p>DETALLS QUE CONSTRUEIXEN ESPAIS.</p>
     </section>
 
-    <section id="models-3d" class="bg-light">
-        <div class="container">
-            <h2>El Projecte: 2 Models 3D</h2>
-            <p class="subtitle">Desenvolupament volumètric, anàlisi d'ombra i materialitat.</p>
-            
-            <div class="models-grid">
-                <!-- Model 1 -->
-                <div class="model-card">
-                    <div class="model-viewer-placeholder">
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Pavelló de Vidre i Formigó">
-                        <span class="badge">Model 01 // Rhino + V-Ray</span>
-                    </div>
-                    <div class="model-info">
-                        <h3>Pavelló Mirador del Segre</h3>
-                        <p>Estructura minimalista en voladís dissenyada per integrar-se en un entorn fluvial. El model 3D estudia la incidència solar durant els solsticis i el comportament tèrmic de la façana ventilada.</p>
-                        <ul>
-                            <li><strong>Superfície:</strong> 145 m²</li>
-                            <li><strong>Materials:</strong> Formigó vist, fusta de roure i vidre baix emissiu.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Model 2 -->
-                <div class="model-card">
-                    <div class="model-viewer-placeholder">
-                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Habitatge Modular Sostenible">
-                        <span class="badge">Model 02 // Revit + Blender</span>
-                    </div>
-                    <div class="model-info">
-                        <h3>Refugi Modular Pirineu</h3>
-                        <p>Prototip d'habitatge prefabricat de baix impacte ambiental. El modelatge detalla les unions estructurals de fusta contralaminada (CLT) i l'aïllament passiu.</p>
-                        <ul>
-                            <li><strong>Superfície:</strong> 82 m²</li>
-                            <li><strong>Materials:</strong> Fusta CLT, pedra seca local i coberta de zinc.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+    <section class="about section-shell" id="sobre-mi">
+      <div class="section-heading">
+        <p class="eyebrow">01 — SOBRE MI</p>
+        <p class="section-aside">Disseny · Tecnologia · Espai</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-title">
+          <h2>Penso en espais,<br><em>treballo en volum.</em></h2>
+          <div class="about-stamp" aria-hidden="true"><span>DES DE</span><strong>2018</strong><span>CREANT ESPAIS</span></div>
         </div>
+        <div class="about-text">
+          <p class="lead">L'arquitectura és una manera d'entendre com vivim, ens relacionem i percebem l'entorn.</p>
+          <p>Soc en Marc, arquitecte amb base a Lleida i una especial predilecció pel modelatge tridimensional. M'agrada treballar des del concepte fins a la visualització final, cuidant tant la lògica constructiva com l'atmosfera de cada projecte.</p>
+          <p>Aquest portfoli recull dos exercicis de desenvolupament 3D: un habitatge unifamiliar i un petit pavelló públic. Dues escales i dues maneres d'explorar la relació entre arquitectura, llum i paisatge.</p>
+          <div class="skill-list" aria-label="Àrees de treball">
+            <span>MODELATGE 3D</span><span>VISUALITZACIÓ</span><span>DISSENY CONCEPTUAL</span><span>DOCUMENTACIÓ</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="portfoli" class="container">
-        <h2>Altres Projectes (Portfoli)</h2>
-        <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Projecte 1">
-                <div class="overlay">
-                    <h4>Rehabilitació Nau Industrial</h4>
-                    <p>Espai cultural polivalent (2025)</p>
-                </div>
-            </div>
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Projecte 2">
-                <div class="overlay">
-                    <h4>Estudi de Coberta Paramètrica</h4>
-                    <p>Disseny generatiu amb Grasshopper (2025)</p>
-                </div>
-            </div>
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" alt="Projecte 3">
-                <div class="overlay">
-                    <h4>Habitatge Entre Mitgeres</h4>
-                    <p>Reforma integral i eficiència energètica (2024)</p>
-                </div>
-            </div>
+    <section class="projects" id="projectes">
+      <div class="section-shell projects-inner">
+        <div class="section-heading">
+          <p class="eyebrow">02 — PORTFOLI</p>
+          <p class="section-aside">Una selecció de treballs · 2026</p>
         </div>
+        <div class="projects-heading-row">
+          <h2>Projectes<br><em>en tres dimensions.</em></h2>
+          <p>Dos models, dues atmosferes. Explora els estudis i descobreix les decisions que defineixen cada proposta.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filtrar projectes">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tots <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="residencial" aria-pressed="false">Residencial <span>01</span></button>
+          <button class="filter-button" type="button" data-filter="public" aria-pressed="false">Espai públic <span>01</span></button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="residencial">
+            <button class="project-visual project-open" type="button" data-project="casa" aria-label="Veure detalls de Casa Llevant">
+              <img src="assets/project-casa.svg" alt="Model 3D d'una casa unifamiliar contemporània amb pati i piscina">
+              <span class="visual-index">PROJECTE 01 / 02</span>
+              <span class="visual-arrow">↗</span>
+            </button>
+            <div class="project-meta"><span>RESIDENCIAL</span><span>2026</span></div>
+            <div class="project-title-row">
+              <div><h3>Casa Llevant</h3><p>Un habitatge obert a la llum del sud.</p></div>
+              <button class="round-arrow project-open" type="button" data-project="casa" aria-label="Més informació sobre Casa Llevant">↗</button>
+            </div>
+          </article>
+
+          <article class="project-card project-card-offset" data-category="public">
+            <button class="project-visual project-open" type="button" data-project="pavello" aria-label="Veure detalls del Pavelló del Bosc">
+              <img src="assets/project-pavello.svg" alt="Model 3D d'un pavelló públic de fusta integrat en un entorn arbrat">
+              <span class="visual-index">PROJECTE 02 / 02</span>
+              <span class="visual-arrow">↗</span>
+            </button>
+            <div class="project-meta"><span>EQUIPAMENT / ESPAI PÚBLIC</span><span>2026</span></div>
+            <div class="project-title-row">
+              <div><h3>Pavelló del Bosc</h3><p>Un refugi lleuger entre els arbres.</p></div>
+              <button class="round-arrow project-open" type="button" data-project="pavello" aria-label="Més informació sobre el Pavelló del Bosc">↗</button>
+            </div>
+          </article>
+        </div>
+        <div class="projects-bottom-note"><span>02 PROJECTES</span><span>MODELATS I VISUALITZATS EN 3D</span><span>2026</span></div>
+      </div>
     </section>
 
-    <section id="contacte" class="bg-dark">
-        <div class="container contact-container">
-            <h2>Contacte</h2>
-            <p>Tens alguna consulta sobre els models 3D o vols col·laborar en un projecte? Escriu-me.</p>
-            
-            <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Missatge enviat correctament! (Això és una demo)');">
-                <input type="text" placeholder="El teu nom" required>
-                <input type="email" placeholder="El teu correu electrònic" required>
-                <textarea rows="4" placeholder="Missatge..." required></textarea>
-                <button type="submit" class="btn btn-light">Enviar Missatge</button>
-            </form>
-
-            <div class="contact-details">
-                <p>📧 marc.soler.arq@exemple.cat | 📍 Lleida, Catalunya</p>
-            </div>
+    <section class="process section-shell">
+      <div class="section-heading">
+        <p class="eyebrow">03 — PROCÉS</p>
+        <p class="section-aside">De l'esbós a l'experiència</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-intro"><h2>Una idea.<br><em>Moltes capes.</em></h2><p>Un bon model 3D no és només una imatge: és una eina per entendre l'espai, comprovar-ne les proporcions i comunicar-ne el potencial.</p></div>
+        <div class="process-steps">
+          <div class="process-step"><span>01</span><div><h3>Concepte</h3><p>Referències, necessitats i primeres decisions de projecte.</p></div><span class="step-mark">＋</span></div>
+          <div class="process-step"><span>02</span><div><h3>Modelatge</h3><p>Geometria, escala, materials i definició dels elements.</p></div><span class="step-mark">＋</span></div>
+          <div class="process-step"><span>03</span><div><h3>Visualització</h3><p>Il·luminació, càmera i imatges per explicar l'arquitectura.</p></div><span class="step-mark">＋</span></div>
         </div>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Marc Soler - Projecte d'Arquitectura. Publicat amb GitHub Pages.</p>
-    </footer>
+    <section class="contact" id="contacte">
+      <div class="section-shell contact-inner">
+        <div class="section-heading"><p class="eyebrow">04 — CONTACTE</p><p class="section-aside">Lleida · Catalunya</p></div>
+        <div class="contact-main">
+          <div><p class="contact-kicker">TENS UNA IDEA AL CAP?</p><h2>Construïm la<br><em>propera idea.</em></h2></div>
+          <div class="contact-detail"><p>Parlem del teu projecte, d'una col·laboració o simplement d'arquitectura.</p><a class="contact-email" href="mailto:hola@marcvidal.studio">hola@marcvidal.studio <span>↗</span></a><a class="button button-light" href="mailto:hola@marcvidal.studio?subject=Parlem%20d%20un%20projecte">Escriu-me un correu <span>↗</span></a></div>
+        </div>
+        <div class="contact-bottom"><span> MARC VIDAL © <span id="year">2026</span></span><span>ARQUITECTURA · MODELATGE 3D</span><a href="#inici">TORNAR A L'INICI ↑</a></div>
+      </div>
+    </section>
+  </main>
 
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Tancar">×</button>
+    <div class="dialog-image"><img id="dialog-image" src="assets/project-casa.svg" alt=""></div>
+    <div class="dialog-content">
+      <p class="eyebrow" id="dialog-category">PROJECTE</p>
+      <h2 id="dialog-title">Casa Llevant</h2>
+      <p id="dialog-description"></p>
+      <div class="dialog-specs" id="dialog-specs"></div>
+      <a class="text-link" href="#contacte" id="dialog-contact">Parlem d'un projecte semblant <span>↗</span></a>
+    </div>
+  </dialog>
+
+  <footer class="site-footer"><span>MV<span class="footer-dot">.</span></span><span>UN PORTFOLI FICTICI · DEMO WEB</span><span>FET AMB CRITERI I CAFÈ.</span></footer>
 </body>
 </html>

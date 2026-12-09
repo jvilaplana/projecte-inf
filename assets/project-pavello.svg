@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" fill="none">
+  <defs>
+    <linearGradient id="psky" x1="80" y1="0" x2="790" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#dce4d9"/><stop offset="1" stop-color="#aebcae"/></linearGradient>
+    <linearGradient id="wood" x1="340" y1="180" x2="640" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#c8ae83"/><stop offset="1" stop-color="#856e4e"/></linearGradient>
+  </defs>
+  <rect width="900" height="690" fill="url(#psky)"/>
+  <path d="M0 442c180-55 292-42 438-3 161 44 303 35 462-10v261H0V442Z" fill="#839782"/>
+  <path d="M0 535c183-45 333-18 490 11 144 27 271 1 410-37v181H0V535Z" fill="#aab7a1"/>
+  <g stroke="#526d58" stroke-width="9" stroke-linecap="round"><path d="M99 488c25-111 21-228 4-332m-4 332c-38-81-60-117-88-140m88 140c34-91 74-130 110-163"/><path d="M781 460c-19-103-15-211 10-315m-10 315c34-75 69-113 104-139m-104 139c-37-84-71-120-110-149"/><path d="M225 463c12-90 9-172-5-249m5 249c-28-61-49-87-76-106m76 106c27-67 54-96 85-120"/></g>
+  <g fill="#769177"><path d="M100 153c-57-52-102-20-94 18 43 23 75 13 94-18Zm2 31c49-52 97-27 105 13-36 29-74 26-105-13Zm-8-33c-3-58-44-78-76-54 5 42 33 65 76 54Z"/><path d="M787 147c-50-49-95-24-93 14 39 23 68 15 93-14Zm-4 31c53-47 98-18 102 23-39 25-76 19-102-23Zm-2-34c5-56-33-81-68-61-2 42 24 69 68 61Z"/><path d="M221 210c-43-42-82-20-80 14 34 19 61 13 80-14Zm-2 27c46-39 84-15 87 20-33 20-66 16-87-20Z"/></g>
+  <path d="m245 347 260-171 270 87-263 179-267-95Z" fill="#b89b70"/>
+  <path d="m245 347 267 95v18l-267-96v-17Z" fill="#806c4f"/>
+  <path d="m512 442 263-179v18L512 460v-18Z" fill="#765f43"/>
+  <path d="m278 354 227-148 224 71-224 153-227-76Z" fill="#d5c19d"/>
+  <path d="m278 354 227 76v110l-227-79V354Z" fill="#b79b70"/>
+  <path d="m505 430 224-153v109L505 540V430Z" fill="#967c57"/>
+  <path d="m319 365 187-123 170 55-173 119-184-51Z" fill="#f1eadb"/>
+  <path d="m319 365 184 51v94l-184-55v-90Z" fill="#7d9584"/>
+  <path d="m503 416 173-119v91L503 510v-94Z" fill="#5a7568"/>
+  <path d="M364 379v88m93-62v88m46-77v87m88-149v88" stroke="#d6dfd0" stroke-width="4" opacity=".8"/>
+  <path d="m231 345 275 98 286-193" stroke="#e2d4b8" stroke-width="8" stroke-linecap="round"/>
+  <path d="m290 536 216 75 260-178" stroke="#e4e8d9" stroke-width="4" stroke-dasharray="7 9"/>
+  <path d="M0 610c180-33 308-8 439 21 150 34 308 4 461-35" stroke="#edf0e4" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M390 523v52m214-94v54" stroke="#655840" stroke-width="7"/>
+  <text x="42" y="54" fill="#f5f3e9" font-family="monospace" font-size="11" letter-spacing="3">PAVELLÓ DEL BOSC / 02</text>
+</svg>
