@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudi 3D | Arquitectura & Modelatge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">ARQ // 3D</div>
+            <ul>
+                <li><a href="#sobre-mi">Qui soc</a></li>
+                <li><a href="#models-3d">Models 3D</a></li>
+                <li><a href="#portfoli">Portfoli</a></li>
+                <li><a href="#contacte">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Exploració espacial a través del modelatge tridimensional.</h1>
+            <p>Projecte d'arquitectura contemporània centrat en la precisió geomètrica i la llum natural.</p>
+            <a href="#models-3d" class="btn">Explora els Models</a>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="container">
+        <h2>Qui soc</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Hola, soc en <strong>Marc Soler</strong>, estudiant d'últim curs d'Arquitectura Tècnica i Edificació. La meva passió se centra en la intersecció entre el disseny arquitectònic sostenible i les noves tecnologies de visualització digital.</p>
+                <p>Aquest espai web recull el meu projecte actual: el desenvolupament integral de dues estructures arquitectòniques concebudes des de zero mitjançant fluxos de treball BIM i renderitzat d'alta precisió.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <span class="number">2</span>
+                    <span class="label">Models 3D Principals</span>
+                </div>
+                <div class="stat-box">
+                    <span class="number">BIM</span>
+                    <span class="label">Metodologia de Treball</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models-3d" class="bg-light">
+        <div class="container">
+            <h2>El Projecte: 2 Models 3D</h2>
+            <p class="subtitle">Desenvolupament volumètric, anàlisi d'ombra i materialitat.</p>
+            
+            <div class="models-grid">
+                <!-- Model 1 -->
+                <div class="model-card">
+                    <div class="model-viewer-placeholder">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Pavelló de Vidre i Formigó">
+                        <span class="badge">Model 01 // Rhino + V-Ray</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Pavelló Mirador del Segre</h3>
+                        <p>Estructura minimalista en voladís dissenyada per integrar-se en un entorn fluvial. El model 3D estudia la incidència solar durant els solsticis i el comportament tèrmic de la façana ventilada.</p>
+                        <ul>
+                            <li><strong>Superfície:</strong> 145 m²</li>
+                            <li><strong>Materials:</strong> Formigó vist, fusta de roure i vidre baix emissiu.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Model 2 -->
+                <div class="model-card">
+                    <div class="model-viewer-placeholder">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Habitatge Modular Sostenible">
+                        <span class="badge">Model 02 // Revit + Blender</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Refugi Modular Pirineu</h3>
+                        <p>Prototip d'habitatge prefabricat de baix impacte ambiental. El modelatge detalla les unions estructurals de fusta contralaminada (CLT) i l'aïllament passiu.</p>
+                        <ul>
+                            <li><strong>Superfície:</strong> 82 m²</li>
+                            <li><strong>Materials:</strong> Fusta CLT, pedra seca local i coberta de zinc.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfoli" class="container">
+        <h2>Altres Projectes (Portfoli)</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Projecte 1">
+                <div class="overlay">
+                    <h4>Rehabilitació Nau Industrial</h4>
+                    <p>Espai cultural polivalent (2025)</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Projecte 2">
+                <div class="overlay">
+                    <h4>Estudi de Coberta Paramètrica</h4>
+                    <p>Disseny generatiu amb Grasshopper (2025)</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" alt="Projecte 3">
+                <div class="overlay">
+                    <h4>Habitatge Entre Mitgeres</h4>
+                    <p>Reforma integral i eficiència energètica (2024)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacte" class="bg-dark">
+        <div class="container contact-container">
+            <h2>Contacte</h2>
+            <p>Tens alguna consulta sobre els models 3D o vols col·laborar en un projecte? Escriu-me.</p>
+            
+            <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Missatge enviat correctament! (Això és una demo)');">
+                <input type="text" placeholder="El teu nom" required>
+                <input type="email" placeholder="El teu correu electrònic" required>
+                <textarea rows="4" placeholder="Missatge..." required></textarea>
+                <button type="submit" class="btn btn-light">Enviar Missatge</button>
+            </form>
+
+            <div class="contact-details">
+                <p>📧 marc.soler.arq@exemple.cat | 📍 Lleida, Catalunya</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Marc Soler - Projecte d'Arquitectura. Publicat amb GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
